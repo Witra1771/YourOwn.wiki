@@ -24,7 +24,6 @@ https://tailwindcss.com/docs/installation
 https://tailwindcss.com/
 
 liveware
-
 https://jetstream.laravel.com/2.x/stacks/livewire.html
 
 security data
