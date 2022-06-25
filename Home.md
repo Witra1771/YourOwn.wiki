@@ -1,3 +1,6 @@
+docker
+https://packagist.org/packages/laravel/sail
+
 Point Of Sales
 https://github.com/opensourcepos/opensourcepos
 
@@ -32,3 +35,15 @@ https://github.com/robertseghedi/laravel-advanced-security
 laravel nova for relation data
 https://github.com/freshbitsweb/laravel-relationships-data
 https://nova.laravel.com/docs/1.0/installation.html#installing-nova
+
+client server
+https://packagist.org/packages/guzzlehttp/guzzle
+
+faker
+https://packagist.org/packages/fakerphp/faker
+
+error
+https://packagist.org/packages/nunomaduro/collision
+
+https://packagist.org/packages/bamarni/composer-bin-plugin
+https://packagist.org/packages/laravel/tinker
