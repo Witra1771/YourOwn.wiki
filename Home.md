@@ -1,8 +1,11 @@
-# point of sales
+# POINT OF SALES
 untuk menambahkan lebih dari 1 item dalam transaksi _https://github.com/opensourcepos/opensourcepos_
 
-# search eangine optimation
+# SEARCH ENGINE OPTIMATION
 untuk menampilkan pencarian teratas berdasarkan dari keyword(kata kunci) yan dicari _seo https://github.com/artesaos/seotools_
+
+# MAIN INTERFACE
+tailwind https://tailwindcss.com/
 
 # kurir
 kurir pengiriman + tracking _https://github.com/Witra1771/rajaongkir_
@@ -30,7 +33,7 @@ https://github.com/laravel/sanctum
 
 tailwind css
 https://tailwindcss.com/docs/installation
-https://tailwindcss.com/
+
 
 liveware
 https://jetstream.laravel.com/2.x/stacks/livewire.html
