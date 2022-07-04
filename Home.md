@@ -1,8 +1,5 @@
 # point of sales
-untuk menambahkan lebih dari 1 item dalam transaksi
-
-## Point Of Sales
-_https://github.com/opensourcepos/opensourcepos_
+untuk menambahkan lebih dari 1 item dalam transaksi _https://github.com/opensourcepos/opensourcepos_
 
 # search eangine optimation
 untuk menampilkan pencarian teratas berdasarkan dari keyword(kata kunci) yan dicari
