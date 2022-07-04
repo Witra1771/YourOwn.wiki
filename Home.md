@@ -2,12 +2,10 @@
 untuk menambahkan lebih dari 1 item dalam transaksi _https://github.com/opensourcepos/opensourcepos_
 
 # search eangine optimation
-untuk menampilkan pencarian teratas berdasarkan dari keyword(kata kunci) yan dicari
-_seo https://github.com/artesaos/seotools_
+untuk menampilkan pencarian teratas berdasarkan dari keyword(kata kunci) yan dicari _seo https://github.com/artesaos/seotools_
 
 # kurir
-kurir pengiriman + tracking
-https://github.com/Witra1771/rajaongkir
+kurir pengiriman + tracking _https://github.com/Witra1771/rajaongkir_
 
 docker
 https://packagist.org/packages/laravel/sail
