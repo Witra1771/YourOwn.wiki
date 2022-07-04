@@ -1,13 +1,22 @@
-seo https://github.com/artesaos/seotools
+# point of sales
+untuk menambahkan lebih dari 1 item dalam transaksi
+
+## Point Of Sales
+_https://github.com/opensourcepos/opensourcepos_
+
+# search eangine optimation
+untuk menampilkan pencarian teratas berdasarkan dari keyword(kata kunci) yan dicari
+_seo https://github.com/artesaos/seotools_
+
+# kurir
+kurir pengiriman + tracking
+https://github.com/Witra1771/rajaongkir
 
 docker
 https://packagist.org/packages/laravel/sail
 
-Point Of Sales
-https://github.com/opensourcepos/opensourcepos
 
-kurir pengiriman + tracking
-https://github.com/Witra1771/rajaongkir
+
 
 login Security
 https://github.com/lenis0012/LoginSecurity-2
