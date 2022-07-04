@@ -1,3 +1,5 @@
+seo https://github.com/artesaos/seotools
+
 docker
 https://packagist.org/packages/laravel/sail
 
